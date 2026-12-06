@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                    LAYRAGA OFFICIAL PROFILE                     -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
-
+<meta name="google-site-verification" content="EgdssqgH1ebaIjgay7SbqtQ_qZ3az6dagT4M2cmP7HQ" />
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=LAYRAGA%20OFFICIAL&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Building%20apps%20that%20matter.&descAlignY=55&descSize=20&descAlign=50" />

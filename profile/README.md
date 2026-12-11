@@ -65,10 +65,6 @@
 </p>
 
 <p>
-<img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/hero-3d.svg" width="100%" alt="LAYRAGA OFFICIAL 3D Showcase" />
-</p>
-
-<p>
 <img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/pixel_walk.svg" width="100%" alt="LAYRAGA OFFICIAL Pixel Detective Activity" />
 </p>
 

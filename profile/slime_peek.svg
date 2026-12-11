@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="100%" height="290" role="img" aria-label="LAYRAGA OFFICIAL Hero Banner with RL Slime Animation">
+  <defs>
+    <!-- Hero Banner Gradient (Matching Capsule Render 6,11,20) -->
+    <linearGradient id="heroWaveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="heroWaveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="topNeonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d9ff"/>
+      <stop offset="50%" stop-color="#ff1e3c"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <filter id="bubbleShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.45"/>
+    </filter>
+    <clipPath id="slimeCoreClip">
+      <circle cx="0" cy="0" r="44"/>
+    </clipPath>
+    <clipPath id="hangSlimeClip">
+      <circle cx="0" cy="0" r="48"/>
+    </clipPath>
+    <clipPath id="hangTopMask">
+      <rect x="-100" y="0" width="200" height="120"/>
+    </clipPath>
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="960" height="290" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- ══════════════════════════════════════════════════════════════════════════ -->
+  <!-- INTEGRATED WAVING HERO BANNER                                              -->
+  <!-- ══════════════════════════════════════════════════════════════════════════ -->
+  <g clip-path="url(#bannerClip)">
+    <!-- Secondary Back Wave -->
+    <path d="M0,0 L960,0 L960,252 Q740,295 490,256 Q240,218 0,268 Z" fill="url(#heroWaveBack)"/>
+
+    <!-- Primary Front Wave -->
+    <path d="M0,0 L960,0 L960,235 Q720,285 480,242 Q240,198 0,248 Z" fill="url(#heroWaveGrad)"/>
+
+    <!-- Subtle Twinkling Stars -->
+    <g fill="#ffffff">
+      <circle cx="95" cy="48" r="2" opacity="0.7">
+        <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="210" cy="185" r="1.6" opacity="0.6">
+        <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="340" cy="42" r="1.8" opacity="0.5">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="640" cy="52" r="2.2" opacity="0.7">
+        <animate attributeName="opacity" values="0.9;0.25;0.9" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="790" cy="175" r="1.7" opacity="0.6">
+        <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="885" cy="65" r="2" opacity="0.7">
+        <animate attributeName="opacity" values="0.85;0.2;0.85" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Sleek Top Neon Border -->
+    <rect x="0" y="0" width="960" height="3.5" fill="url(#topNeonLine)"/>
+
+    <!-- Hero Title & Subtitle -->
+    <g text-anchor="middle" filter="url(#textShadow)">
+      <text x="480" y="138" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="2">LAYRAGA OFFICIAL</text>
+      <text x="480" y="176" fill="#e0f2fe" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500">Building apps that matter.</text>
+    </g>
+  </g>
+
+  <!-- ══════════════════════════════════════════════════════════════════════════ -->
+  <!-- PHASE 1 (0s - 7.5s): RL SLIME PARACHUTE DESCENT + WAVE + TALKING GREETING -->
+  <!-- ══════════════════════════════════════════════════════════════════════════ -->
+  <g transform="translate(185, 0)">
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0,-95; 0,95; 0,145; 0,158; 0,375; 0,375"
+        keyTimes="0; 0.08; 0.22; 0.36; 0.49; 1"
+        dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+        values="0; 1; 1; 1; 0; 0"
+        keyTimes="0; 0.04; 0.22; 0.44; 0.49; 1"
+        dur="15s" repeatCount="indefinite"/>
+
+      <!-- Gentle Pendulum Sway -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate"
+          values="0 0 -105; -7 0 -105; 7 0 -105; -5 0 -105; 5 0 -105; 0 0 -105"
+          keyTimes="0; 0.12; 0.24; 0.34; 0.43; 0.50"
+          dur="15s" repeatCount="indefinite"/>
+
+        <!-- Parachute Cords -->
+        <g stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round" opacity="0.95">
+          <line x1="-54" y1="-64" x2="-34" y2="-28"/>
+          <line x1="-18" y1="-66" x2="-12" y2="-40"/>
+          <line x1="18" y1="-66" x2="12" y2="-40"/>
+          <line x1="54" y1="-64" x2="34" y2="-28"/>
+        </g>
+
+        <!-- Parachute Canopy -->
+        <g>
+          <path d="M-58,-64 C-58,-112 58,-112 58,-64 Q38,-72 19,-64 Q0,-72 -19,-64 Q-38,-72 -58,-64 Z"
+            fill="#ff1e3c" stroke="#1a0606" stroke-width="2.5"/>
+          <path d="M-22,-65 C-20,-101 20,-101 22,-65 Q11,-70 0,-64 Q-11,-70 -22,-65 Z"
+            fill="#fafae8" stroke="#1a0606" stroke-width="2"/>
+          <circle cx="0" cy="-101" r="4" fill="#00d9ff" stroke="#1a0606" stroke-width="2"/>
+        </g>
+
+        <!-- Little Waving Hand (Right Side) -->
+        <g transform="translate(42, 4)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="-10 0 8; 32 0 8; -22 0 8; 32 0 8; -22 0 8; 32 0 8; -15 0 8"
+              keyTimes="0; 0.12; 0.19; 0.26; 0.33; 0.40; 0.48"
+              dur="15s" repeatCount="indefinite"/>
+            <path d="M0,10 C6,2 14,-10 21,-7 C27,-4 21,9 12,16 C7,20 1,17 0,10 Z"
+              fill="#fafae8" stroke="#1a0606" stroke-width="2.4"/>
+            <path d="M24,-12 Q28,-8 26,-3" fill="none" stroke="#00d9ff" stroke-width="2" stroke-linecap="round">
+              <animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0;0.18;0.25;0.34;0.45" dur="15s" repeatCount="indefinite"/>
+            </path>
+          </g>
+        </g>
+
+        <!-- Little Left Hand -->
+        <path d="M-43,6 C-50,2 -56,8 -52,15 C-49,21 -42,19 -40,13 Z"
+          fill="#ff1e3c" stroke="#1a0606" stroke-width="2.4"/>
+
+        <!-- RL Slime Mascot Body -->
+        <g>
+          <circle cx="0" cy="0" r="46" fill="#180505" stroke="#1a0606" stroke-width="3"/>
+          <g clip-path="url(#slimeCoreClip)">
+            <path d="M20,-46 A46,46 0 1,0 14,46 L8,34 A34,34 0 1,1 15,-34 Z" fill="#fafae8"/>
+            <path d="M-38,22 A46,46 0 0,0 14,46 L8,34 A34,34 0 0,1 -28,16 Z" fill="#dcd8cc" opacity="0.7"/>
+            <path d="M18,-46 A46,46 0 0,1 12,46 L-12,8 L-4,2 L16,33 A33,33 0 0,0 14,-34 Z" fill="#ff0000"/>
+            <circle cx="0" cy="0" r="34" fill="#0c0202"/>
+            <path d="M-36,0 A36,36 0 0,1 14,-33 L18,-43 A45,45 0 0,0 -45,0 A45,45 0 0,0 10,44 L8,35 A35,35 0 0,1 -36,0 Z" fill="#fafae8"/>
+            <path d="M16,-43 A45,45 0 0,1 10,44 L7,34 A35,35 0 0,0 14,-33 Z" fill="#ff0000"/>
+            <path d="M-23,19 L-23,-14 L-5,-14 C3,-14 7,-9 7,-3 C7,2 4,6 -2,7 L12,26 L2,26 L-10,8 L-14,8 L-14,19 Z M-14,-6 L-14,1 L-5,1 C-2,1 0,-1 0,-3 C0,-5 -2,-6 -5,-6 Z" fill="#ff0000"/>
+            <path d="M13,-28 L22,-28 L17,11 L29,11 L28,19 L7,19 Z" fill="#fafae8"/>
+          </g>
+          <circle cx="0" cy="0" r="45" fill="none" stroke="#1a0606" stroke-width="3"/>
+
+          <!-- Kawaii Face + Talking Mouth Animation -->
+          <g>
+            <ellipse cx="-23" cy="17" rx="7.5" ry="4" fill="#ff9e9e" opacity="0.9"/>
+            <ellipse cx="23" cy="17" rx="7.5" ry="4" fill="#ff9e9e" opacity="0.9"/>
+            <path d="M-21,13 C-21,-1 -10,-1 -10,13 Q-15.5,9.5 -21,13 Z" fill="#ffffff" stroke="#1a0606" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M10,13 C10,-1 21,-1 21,13 Q15.5,9.5 10,13 Z" fill="#ffffff" stroke="#1a0606" stroke-width="2.4" stroke-linejoin="round"/>
+
+            <!-- Closed :3 Mouth -->
+            <path d="M-7,17 Q-3.5,23 0,17 Q3.5,23 7,17" fill="none" stroke="#1a0606" stroke-width="2.8" stroke-linecap="round">
+              <animate attributeName="opacity"
+                values="1; 1; 0; 1; 0; 1; 0; 1; 0; 1; 0; 1; 1"
+                keyTimes="0; 0.14; 0.16; 0.19; 0.22; 0.25; 0.28; 0.31; 0.34; 0.37; 0.40; 0.42; 1"
+                dur="15s" repeatCount="indefinite"/>
+            </path>
+
+            <!-- Open Talking Mouth -->
+            <g opacity="0">
+              <animate attributeName="opacity"
+                values="0; 0; 1; 0; 1; 0; 1; 0; 1; 0; 1; 0; 0"
+                keyTimes="0; 0.14; 0.16; 0.19; 0.22; 0.25; 0.28; 0.31; 0.34; 0.37; 0.40; 0.42; 1"
+                dur="15s" repeatCount="indefinite"/>
+              <path d="M-6.5,16 Q0,14.5 6.5,16 Q7.5,26.5 0,26.5 Q-7.5,26.5 -6.5,16 Z" fill="#7f1d1d" stroke="#1a0606" stroke-width="2.2" stroke-linejoin="round"/>
+              <ellipse cx="0" cy="23.5" rx="4" ry="2.2" fill="#fb7185"/>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- Greeting Speech Bubble -->
+      <g transform="translate(68, -68)" filter="url(#bubbleShadow)">
+        <animate attributeName="opacity"
+          values="0; 0; 1; 1; 0; 0"
+          keyTimes="0; 0.12; 0.16; 0.41; 0.45; 1"
+          dur="15s" repeatCount="indefinite"/>
+        <rect x="0" y="0" width="236" height="50" rx="14" fill="#ffffff" stroke="#1a0606" stroke-width="2.5"/>
+        <polygon points="-11,26 1,18 1,32" fill="#ffffff" stroke="#1a0606" stroke-width="2.5" stroke-linejoin="round"/>
+        <rect x="-1" y="17" width="4" height="16" fill="#ffffff"/>
+        <text x="16" y="21" fill="#ff0000" font-family="Fira Code, Segoe UI, sans-serif" font-size="13" font-weight="800">Hey there! 👋</text>
+        <text x="16" y="38" fill="#0f172a" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Welcome to LAYRAGA OFFICIAL!</text>
+        <text x="244" y="10" fill="#00d9ff" font-size="14">✦</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ══════════════════════════════════════════════════════════════════════════ -->
+  <!-- PHASE 2 (7.8s - 15s): HANGING RL SLIME AT TOP EDGE OF BANNER               -->
+  <!-- ══════════════════════════════════════════════════════════════════════════ -->
+  <g transform="translate(480, 0)" clip-path="url(#hangTopMask)">
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0,-78; 0,-78; 0,20; 0,14; 0,14; 0,-78"
+        keyTimes="0; 0.51; 0.55; 0.58; 0.95; 1"
+        dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+        values="0; 0; 1; 1; 1; 0"
+        keyTimes="0; 0.50; 0.53; 0.94; 0.98; 1"
+        dur="15s" repeatCount="indefinite"/>
+
+      <g>
+        <circle cx="0" cy="0" r="50" fill="#180505" stroke="#1a0606" stroke-width="3"/>
+        <g clip-path="url(#hangSlimeClip)">
+          <path d="M22,-50 A50,50 0 1,0 15,50 L8,37 A37,37 0 1,1 16,-37 Z" fill="#fafae8"/>
+          <path d="M-41,24 A50,50 0 0,0 15,50 L8,37 A37,37 0 0,1 -30,17 Z" fill="#dcd8cc" opacity="0.7"/>
+          <path d="M20,-50 A50,50 0 0,1 13,50 L-13,8 L-4,2 L17,36 A36,36 0 0,0 15,-37 Z" fill="#ff0000"/>
+          <circle cx="0" cy="0" r="37" fill="#0c0202"/>
+          <path d="M-39,0 A39,39 0 0,1 15,-36 L20,-46 A49,49 0 0,0 -49,0 A49,49 0 0,0 11,48 L8,38 A38,38 0 0,1 -39,0 Z" fill="#fafae8"/>
+          <path d="M17,-46 A49,49 0 0,1 11,48 L7,37 A38,38 0 0,0 15,-36 Z" fill="#ff0000"/>
+          <path d="M-24,20 L-24,-15 L-5,-15 C3,-15 8,-9 8,-3 C8,2 4,7 -2,8 L13,28 L2,28 L-10,8 L-15,8 L-15,20 Z M-15,-7 L-15,1 L-5,1 C-2,1 0,-1 0,-3 C0,-6 -2,-7 -5,-7 Z" fill="#ff0000"/>
+          <path d="M14,-30 L24,-30 L18,12 L31,12 L30,20 L8,20 Z" fill="#fafae8"/>
+        </g>
+        <circle cx="0" cy="0" r="49" fill="none" stroke="#1a0606" stroke-width="3"/>
+
+        <ellipse cx="-24" cy="22" rx="7.5" ry="4" fill="#ff9e9e" opacity="0.9"/>
+        <ellipse cx="24" cy="22" rx="7.5" ry="4" fill="#ff9e9e" opacity="0.9"/>
+        <path d="M-7,23 Q-3.5,29 0,23 Q3.5,29 7,23" fill="none" stroke="#1a0606" stroke-width="2.8" stroke-linecap="round"/>
+
+        <!-- Peeking Oval Eyes Looking Around -->
+        <g transform="translate(0, 11)">
+          <ellipse cx="-17" cy="0" rx="10" ry="8.5" fill="#ffffff" stroke="#1a0606" stroke-width="2.3"/>
+          <ellipse cx="17" cy="0" rx="10" ry="8.5" fill="#ffffff" stroke="#1a0606" stroke-width="2.3"/>
+          <g>
+            <animateTransform attributeName="transform" type="translate"
+              values="0,0; 0,0; -4.5,0.5; 4.5,0.5; -3.5,2.5; 3.5,2.5; 0,0; 0,0"
+              keyTimes="0; 0.58; 0.65; 0.73; 0.81; 0.88; 0.93; 1"
+              dur="15s" repeatCount="indefinite"/>
+            <circle cx="-17" cy="0" r="4.1" fill="#1a0606"/>
+            <circle cx="17" cy="0" r="4.1" fill="#1a0606"/>
+            <circle cx="-15.5" cy="-1.5" r="1.4" fill="#ffffff"/>
+            <circle cx="18.5" cy="-1.5" r="1.4" fill="#ffffff"/>
+          </g>
+          <g>
+            <animate attributeName="opacity"
+              values="0; 0; 1; 0; 0; 1; 0; 0"
+              keyTimes="0; 0.70; 0.715; 0.73; 0.86; 0.875; 0.89; 1"
+              dur="15s" repeatCount="indefinite"/>
+            <ellipse cx="-17" cy="0" rx="10.8" ry="9" fill="#0c0202"/>
+            <ellipse cx="17" cy="0" rx="10.8" ry="9" fill="#0c0202"/>
+            <path d="M-25,1 Q-17,5 -9,1" fill="none" stroke="#fafae8" stroke-width="2.1" stroke-linecap="round"/>
+            <path d="M9,1 Q17,5 25,1" fill="none" stroke="#fafae8" stroke-width="2.1" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

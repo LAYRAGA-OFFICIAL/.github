@@ -4,50 +4,69 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=LAYRAGA%20OFFICIAL&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Building%20apps%20that%20matter.&descAlignY=55&descSize=20&descAlign=50" />
-
-<a href="https://github.com/LAYRAGA-OFFICIAL">
-  <img src="https://github.com/LAYRAGA-OFFICIAL/.github/blob/main/profile/logo.png" alt="LAYRAGA OFFICIAL Logo" width="180" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/LAYRAGA-OFFICIAL">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%E2%AD%90+Welcome+to+LAYRAGA+OFFICIAL+%E2%AD%90;Building+apps+that+matter.;Open+Source+%7C+Modern+%7C+Beautiful" alt="Typing SVG" />
-</a>
-
-<br/>
-
 <p>
-  <a href="https://github.com/LAYRAGA-OFFICIAL">
-    <img src="https://img.shields.io/badge/Organization-LAYRAGA%20OFFICIAL-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
-  </a>
-  <a href="https://github.com/LAYRAGA-OFFICIAL">
-    <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-ec4899?style=for-the-badge&labelColor=0d1117" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-Actively%20Building-brightgreen?style=for-the-badge&labelColor=0d1117" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=LAYRAGA%20OFFICIAL&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Building%20apps%20that%20matter.&descAlignY=55&descSize=20&descAlign=50" alt="LAYRAGA OFFICIAL Banner" />
 </p>
 
 <p>
-  <a href="https://github.com/LAYRAGA-OFFICIAL">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/layraga_official">
-    <img src="https://img.shields.io/badge/Twitter/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="mailto:hello@layraga.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://layraga.com">
-    <img src="https://img.shields.io/badge/Website-00d9ff?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
+<a href="https://github.com/LAYRAGA-OFFICIAL">
+<img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/logo.png" alt="LAYRAGA OFFICIAL Logo" width="180" />
+</a>
 </p>
 
+<p>
+<a href="https://github.com/LAYRAGA-OFFICIAL">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=140&lines=%E2%AD%90+Welcome+to+LAYRAGA+OFFICIAL+%E2%AD%90;Building+apps+that+matter.;Open+Source+%7C+Modern+%7C+Beautiful" alt="Typing SVG" />
+</a>
+</p>
+
+<p>
+<a href="https://github.com/LAYRAGA-OFFICIAL">
+<img src="https://img.shields.io/badge/Organization-LAYRAGA%20OFFICIAL-00d9ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Organization" />
+</a>
+<a href="https://github.com/LAYRAGA-OFFICIAL">
+<img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-ec4899?style=for-the-badge&labelColor=0d1117" alt="Open Source" />
+</a>
+<img src="https://img.shields.io/badge/Status-Actively%20Building-brightgreen?style=for-the-badge&labelColor=0d1117" alt="Status" />
+</p>
+
+<p>
+<a href="https://www.instagram.com/layraga.official/">
+<img src="https://img.shields.io/badge/Instagram-@layraga.official-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://www.threads.net/@layraga.official">
+<img src="https://img.shields.io/badge/Threads-@layraga.official-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" />
+</a>
+<a href="https://www.tiktok.com/@layraga.official">
+<img src="https://img.shields.io/badge/TikTok-@layraga.official-010101?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+</a>
+</p>
+
+<p>
+<a href="https://www.youtube.com/@layraga.official">
+<img src="https://img.shields.io/badge/YouTube-@layraga.official-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>
+<a href="https://x.com/layraga_official">
+<img src="https://img.shields.io/badge/X-@layraga__official-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+<a href="https://github.com/LAYRAGA-OFFICIAL">
+<img src="https://img.shields.io/badge/GitHub-LAYRAGA--OFFICIAL-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+</p>
+
+<p>
+<a href="https://layragaofficial.com">
+<img src="https://img.shields.io/badge/Website-layragaofficial.com-00d9ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
+<a href="mailto:hello@layraga.com">
+<img src="https://img.shields.io/badge/Email-hello@layraga.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 <img src="https://komarev.com/ghpvc/?username=LAYRAGA-OFFICIAL&label=Profile%20Views&color=00d9ff&style=for-the-badge" alt="Profile Views" />
+</p>
 
-<br/><br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+</p>
 
 </div>
 
@@ -56,54 +75,48 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> About Us
-
+<h2><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="Wave" /> About Us</h2>
 </div>
 
-<table align="center" border="0">
+<table align="center" border="0" width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 Who We Are
+<h3>🚀 Who We Are</h3>
 
-**LAYRAGA OFFICIAL** is an independent software studio focused on building **modern, useful, and open-source applications**.
+<p><strong>LAYRAGA OFFICIAL</strong> is an independent software studio focused on building <strong>modern, useful, and open-source applications</strong>.</p>
 
-We believe great software should be:
+<p>We believe great software should be:</p>
 
-| | |
-|---|---|
-| 🆓 **Free & Open** | Accessible to everyone |
-| 🎨 **Beautiful** | Great UX matters |
-| ⚡ **Fast** | Performance first |
-| 🔒 **Secure** | Privacy by design |
-| 🌍 **Global** | Built for the world |
+<table width="100%">
+<tr><td>🆓 <strong>Free &amp; Open</strong></td><td>Accessible to everyone</td></tr>
+<tr><td>🎨 <strong>Beautiful</strong></td><td>Great UX matters</td></tr>
+<tr><td>⚡ <strong>Fast</strong></td><td>Performance first</td></tr>
+<tr><td>🔒 <strong>Secure</strong></td><td>Privacy by design</td></tr>
+<tr><td>🌍 <strong>Global</strong></td><td>Built for the world</td></tr>
+</table>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<div align="center">
+<h3>💬 Our Motto</h3>
 
-### 💬 Our Motto
-
-<br/>
-
-<a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=EC4899&center=true&vCenter=true&multiline=true&repeat=true&width=400&height=120&lines=Build+tools+you+wish+existed.;Code+with+passion.;Ship+with+purpose." alt="Motto" />
+<p>
+<a href="https://github.com/LAYRAGA-OFFICIAL">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=EC4899&center=true&vCenter=true&multiline=true&repeat=true&width=400&height=135&lines=Build+tools+you+wish+existed.;Code+with+passion.;Ship+with+purpose." alt="Motto" />
 </a>
+</p>
 
-<br/><br/>
-
-<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="250" />
-
-</div>
+<p>
+<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="250" alt="Coding GIF" />
+</p>
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -111,65 +124,61 @@ We believe great software should be:
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-
-## <img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35"> What We're Building
-
+<h2><img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35" alt="Projects" /> What We're Building</h2>
 </div>
 
 <table align="center" width="100%">
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
-### 🌐 Hublr
+<h3>🌐 Hublr</h3>
 
-<br/>
-
+<p>
 <a href="https://github.com/LAYRAGA-OFFICIAL/hublr">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=500&color=00D9FF&center=true&vCenter=true&width=300&lines=Centralized+Hub+App..." alt="Hublr" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=500&color=00D9FF&center=true&vCenter=true&width=300&height=40&lines=Centralized+Hub+App..." alt="Hublr" />
 </a>
+</p>
 
-<br/><br/>
-
+<p>
 <a href="https://github.com/LAYRAGA-OFFICIAL/hublr">
-  <img src="https://img.shields.io/badge/Repository-hublr-00d9ff?style=for-the-badge&logo=github&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Repository-hublr-00d9ff?style=for-the-badge&logo=github&labelColor=0d1117" alt="Hublr Repo" />
 </a>
-<br/><br/>
-<img src="https://img.shields.io/badge/Status-Actively%20Developing-00d9ff?style=flat-square&labelColor=0d1117" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Status-Actively%20Developing-00d9ff?style=flat-square&labelColor=0d1117" alt="Hublr Status" />
+</p>
 
 </td>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
-### 🔍 Scanlr
+<h3>🔍 Scanlr</h3>
 
-<br/>
-
+<p>
 <a href="https://github.com/LAYRAGA-OFFICIAL/scanlr">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=500&color=EC4899&center=true&vCenter=true&width=300&lines=Smart+Scanning+Tool..." alt="Scanlr" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=500&color=EC4899&center=true&vCenter=true&width=300&height=40&lines=Smart+Scanning+Tool..." alt="Scanlr" />
 </a>
+</p>
 
-<br/><br/>
-
+<p>
 <a href="https://github.com/LAYRAGA-OFFICIAL/scanlr">
-  <img src="https://img.shields.io/badge/Repository-scanlr-ec4899?style=for-the-badge&logo=github&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Repository-scanlr-ec4899?style=for-the-badge&logo=github&labelColor=0d1117" alt="Scanlr Repo" />
 </a>
-<br/><br/>
-<img src="https://img.shields.io/badge/Status-Actively%20Developing-ec4899?style=flat-square&labelColor=0d1117" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Status-Actively%20Developing-ec4899?style=flat-square&labelColor=0d1117" alt="Scanlr Status" />
+</p>
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-
-<br/>
-
-> 📌 **Check out our repositories above!** Explore, contribute, or submit issues.
-> ⭐ **Star & watch** our projects to support development.
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
+<p>📌 <strong>Check out our repositories above!</strong> Explore, contribute, or submit issues.<br/>⭐ <strong>Star &amp; watch</strong> our projects to support development.</p>
+<p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+</p>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -177,48 +186,69 @@ We believe great software should be:
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-
-## <img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35"> Our Mission
-
-**To build high-quality, open-source applications that solve real problems and make technology more accessible for everyone.**
-
+<h2><img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35" alt="Mission" /> Our Mission</h2>
+<p><strong>To build high-quality, open-source applications that solve real problems and make technology more accessible for everyone.</strong></p>
 </div>
 
 <table align="center" width="100%">
 <tr>
 <td width="25%" align="center">
-  <img src="https://media.giphy.com/media/l0HlHFRbmaZtBRhXG/giphy.gif" width="60" />
-  <br/>
-  <b>💡 Innovation</b>
-  <br/>
-  <sub>Solving problems in new ways</sub>
+<img src="https://media.giphy.com/media/l0HlHFRbmaZtBRhXG/giphy.gif" width="60" alt="Innovation" />
+
+
+
+
+<b>💡 Innovation</b>
+
+
+
+
+<sub>Solving problems in new ways</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="60" />
-  <br/>
-  <b>🌐 Community</b>
-  <br/>
-  <sub>Building in public, together</sub>
+<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="60" alt="Community" />
+
+
+
+
+<b>🌐 Community</b>
+
+
+
+
+<sub>Building in public, together</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://media.giphy.com/media/26n6WywJyh39n1pBu/giphy.gif" width="60" />
-  <br/>
-  <b>🎓 Learning</b>
-  <br/>
-  <sub>Sharing knowledge through code</sub>
+<img src="https://media.giphy.com/media/26n6WywJyh39n1pBu/giphy.gif" width="60" alt="Learning" />
+
+
+
+
+<b>🎓 Learning</b>
+
+
+
+
+<sub>Sharing knowledge through code</sub>
 </td>
 <td width="25%" align="center">
-  <img src="https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif" width="60" />
-  <br/>
-  <b>❤️ Craftsmanship</b>
-  <br/>
-  <sub>Doing things right, not just fast</sub>
+<img src="https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif" width="60" alt="Craftsmanship" />
+
+
+
+
+<b>❤️ Craftsmanship</b>
+
+
+
+
+<sub>Doing things right, not just fast</sub>
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -226,86 +256,48 @@ We believe great software should be:
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-
-## <img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35"> Our Core Values
-
+<h2><img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35" alt="Values" /> Our Core Values</h2>
 </div>
 
 <table align="center" width="100%">
 <tr>
-<td align="center" width="33%">
-
-### 🔓 Open Source First
-
-<img src="https://img.shields.io/badge/Philosophy-Free%20%26%20Accessible-00d9ff?style=flat-square&labelColor=0d1117" />
-
-<br/><br/>
-
-Code should be free and accessible to everyone, everywhere.
-
+<td align="center" width="33%" valign="top">
+<h3>🔓 Open Source First</h3>
+<p><img src="https://img.shields.io/badge/Philosophy-Free%20%26%20Accessible-00d9ff?style=flat-square&labelColor=0d1117" alt="Open Source" /></p>
+<p>Code should be free and accessible to everyone, everywhere.</p>
 </td>
-<td align="center" width="33%">
-
-### 🎨 Design Matters
-
-<img src="https://img.shields.io/badge/Philosophy-Beautiful%20Tools-ec4899?style=flat-square&labelColor=0d1117" />
-
-<br/><br/>
-
-Beautiful tools are better tools. UX is not optional.
-
+<td align="center" width="33%" valign="top">
+<h3>🎨 Design Matters</h3>
+<p><img src="https://img.shields.io/badge/Philosophy-Beautiful%20Tools-ec4899?style=flat-square&labelColor=0d1117" alt="Design" /></p>
+<p>Beautiful tools are better tools. UX is not optional.</p>
 </td>
-<td align="center" width="33%">
-
-### 🔐 Privacy First
-
-<img src="https://img.shields.io/badge/Philosophy-User%20Data-8b5cf6?style=flat-square&labelColor=0d1117" />
-
-<br/><br/>
-
-User data belongs to users. Period.
-
+<td align="center" width="33%" valign="top">
+<h3>🔐 Privacy First</h3>
+<p><img src="https://img.shields.io/badge/Philosophy-User%20Data-8b5cf6?style=flat-square&labelColor=0d1117" alt="Privacy" /></p>
+<p>User data belongs to users. Period.</p>
 </td>
 </tr>
 <tr>
-<td align="center" width="33%">
-
-### 🚀 Ship Fast
-
-<img src="https://img.shields.io/badge/Philosophy-Iterate%20%26%20Learn-10b981?style=flat-square&labelColor=0d1117" />
-
-<br/><br/>
-
-Iterate, learn, improve. Perfection is the enemy of progress.
-
+<td align="center" width="33%" valign="top">
+<h3>🚀 Ship Fast</h3>
+<p><img src="https://img.shields.io/badge/Philosophy-Iterate%20%26%20Learn-10b981?style=flat-square&labelColor=0d1117" alt="Ship Fast" /></p>
+<p>Iterate, learn, improve. Perfection is the enemy of progress.</p>
 </td>
-<td align="center" width="33%">
-
-### 🤝 Build in Public
-
-<img src="https://img.shields.io/badge/Philosophy-Share%20Journey-f59e0b?style=flat-square&labelColor=0d1117" />
-
-<br/><br/>
-
-Share the journey, not just the result. Transparency wins.
-
+<td align="center" width="33%" valign="top">
+<h3>🤝 Build in Public</h3>
+<p><img src="https://img.shields.io/badge/Philosophy-Share%20Journey-f59e0b?style=flat-square&labelColor=0d1117" alt="Build in Public" /></p>
+<p>Share the journey, tools, and lessons openly on Instagram &amp; GitHub.</p>
 </td>
-<td align="center" width="33%">
-
-### ⚡ Performance
-
-<img src="https://img.shields.io/badge/Philosophy-Fast%20by%20Default-ef4444?style=flat-square&labelColor=0d1117" />
-
-<br/><br/>
-
-Every millisecond counts. Speed is a feature.
-
+<td align="center" width="33%" valign="top">
+<h3>⚡ Performance</h3>
+<p><img src="https://img.shields.io/badge/Philosophy-Fast%20by%20Default-ef4444?style=flat-square&labelColor=0d1117" alt="Performance" /></p>
+<p>Every millisecond counts. Speed is a feature.</p>
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -313,72 +305,76 @@ Every millisecond counts. Speed is a feature.
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
+<h2><img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35" alt="Tech Stack" /> Tech Stack</h2>
 
-## <img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35"> Tech Stack
-
-<br/>
-
-### 🎨 Frontend
+<h3>🎨 Frontend</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,vite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,vite&theme=dark" alt="Frontend" />
 </p>
 
-### ⚙️ Backend
+<h3>⚙️ Backend</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,go,rust,graphql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,go,rust,graphql&theme=dark" alt="Backend" />
 </p>
 
-### 🗄️ Database & Cloud
+<h3>🗄️ Database &amp; Cloud</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase,supabase,aws,docker,vercel&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase,supabase,aws,docker,vercel&theme=dark" alt="Database and Cloud" />
 </p>
 
-### 🛠️ Tools
+<h3>🛠️ Tools</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,bash&theme=dark" alt="Tools" />
 </p>
-
 </div>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                        GITHUB STATS SECTION                     -->
+<!--                      GITHUB REPOSITORIES                        -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
+<h2><img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35" alt="Repositories" /> GitHub Repositories</h2>
 
-## <img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35"> GitHub Analytics
-
-<br/>
-
-<a href="https://github.com/LAYRAGA-OFFICIAL">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LAYRAGA-OFFICIAL&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=ec4899&text_color=ffffff" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LAYRAGA-OFFICIAL&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=ffffff" />
+<table align="center" width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>🌐 HUBLR</h3>
+<p>
+<a href="https://github.com/LAYRAGA-OFFICIAL/hublr">
+<img src="https://img.shields.io/github/stars/LAYRAGA-OFFICIAL/hublr?style=for-the-badge&color=00d9ff&labelColor=0d1117" alt="Hublr Stars" />
 </a>
-
-<br/><br/>
-
-<a href="https://github.com/LAYRAGA-OFFICIAL">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LAYRAGA-OFFICIAL&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d9ff&ring=ec4899&fire=ec4899&currStreakLabel=00d9ff" />
+<a href="https://github.com/LAYRAGA-OFFICIAL/hublr/blob/main/LICENSE">
+<img src="https://img.shields.io/github/license/LAYRAGA-OFFICIAL/hublr?style=for-the-badge&color=10b981&labelColor=0d1117" alt="Hublr License" />
 </a>
-
-<br/><br/>
-
-<a href="https://github.com/LAYRAGA-OFFICIAL">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LAYRAGA-OFFICIAL&theme=tokyo-night&bg_color=0d1117&color=00d9ff&line=ec4899&point=ffffff&area=true&hide_border=true" width="100%" />
+</p>
+<p>
+<img src="https://img.shields.io/github/last-commit/LAYRAGA-OFFICIAL/hublr?style=flat-square&color=00d9ff&labelColor=0d1117" alt="Hublr Last Commit" />
+</p>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>🔍 SCANLR</h3>
+<p>
+<a href="https://github.com/LAYRAGA-OFFICIAL/scanlr">
+<img src="https://img.shields.io/github/stars/LAYRAGA-OFFICIAL/scanlr?style=for-the-badge&color=ec4899&labelColor=0d1117" alt="Scanlr Stars" />
 </a>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=LAYRAGA-OFFICIAL&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" />
-
+<a href="https://github.com/LAYRAGA-OFFICIAL/scanlr/blob/main/LICENSE">
+<img src="https://img.shields.io/github/license/LAYRAGA-OFFICIAL/scanlr?style=for-the-badge&color=10b981&labelColor=0d1117" alt="Scanlr License" />
+</a>
+</p>
+<p>
+<img src="https://img.shields.io/github/last-commit/LAYRAGA-OFFICIAL/scanlr?style=flat-square&color=ec4899&labelColor=0d1117" alt="Scanlr Last Commit" />
+</p>
+</td>
+</tr>
+</table>
 </div>
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -386,28 +382,42 @@ Every millisecond counts. Speed is a feature.
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-
-## <img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35"> Roadmap 2026
-
+<h2><img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35" alt="Roadmap" /> Roadmap 2026</h2>
 </div>
 
-```mermaid
-%%{init: {'theme':'dark', 'themeVariables': { 'primaryColor':'#00d9ff','primaryTextColor':'#fff','primaryBorderColor':'#ec4899','lineColor':'#8b5cf6','secondaryColor':'#ec4899','tertiaryColor':'#0d1117'}}}%%
-timeline
-    title LAYRAGA OFFICIAL Journey
-    section Q1 2026
-        Foundation : Organization Setup
-                   : Hublr Core Development
-                   : Scanlr Initial Build
-    section Q2 2026
-        Launch : Hublr & Scanlr Public Release
-               : Open Source Documentation
-               : Community Outreach
-    section Q3 2026
-        Growth : Feature Enhancements
-               : Contributor Program
-               : v2.0 Releases
-    section Q4 2026
-        Scale : Platform Integration
-              : Global Community Expansion
-              : Annual Review
+<table align="center" width="100%">
+<tr>
+<td width="25%" valign="top">
+<p><img src="https://img.shields.io/badge/Q1%202026-Foundation-00d9ff?style=for-the-badge&labelColor=0d1117" alt="Q1 2026" /></p>
+<ul>
+<li>Organization Setup</li>
+<li>Hublr Core Development</li>
+<li>Scanlr Initial Build</li>
+</ul>
+</td>
+<td width="25%" valign="top">
+<p><img src="https://img.shields.io/badge/Q2%202026-Launch-ec4899?style=for-the-badge&labelColor=0d1117" alt="Q2 2026" /></p>
+<ul>
+<li>Hublr &amp; Scanlr Public Release</li>
+<li>Open Source Documentation</li>
+<li>Community Outreach</li>
+</ul>
+</td>
+<td width="25%" valign="top">
+<p><img src="https://img.shields.io/badge/Q3%202026-Growth-8b5cf6?style=for-the-badge&labelColor=0d1117" alt="Q3 2026" /></p>
+<ul>
+<li>Feature Enhancements</li>
+<li>Contributor Program</li>
+<li>v2.0 Releases</li>
+</ul>
+</td>
+<td width="25%" valign="top">
+<p><img src="https://img.shields.io/badge/Q4%202026-Scale-10b981?style=for-the-badge&labelColor=0d1117" alt="Q4 2026" /></p>
+<ul>
+<li>Platform Integration</li>
+<li>Global Community Expansion</li>
+<li>Annual Review</li>
+</ul>
+</td>
+</tr>
+</table>

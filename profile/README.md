@@ -5,11 +5,7 @@
 <div align="center">
 
 <p>
-<img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/slime_peek.svg" width="100%" alt="RL Slime Greeting" />
-</p>
-
-<p>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=LAYRAGA%20OFFICIAL&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Building%20apps%20that%20matter.&descAlignY=55&descSize=20&descAlign=50" alt="LAYRAGA OFFICIAL Banner" />
+<img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/slime_peek.svg" width="100%" alt="LAYRAGA OFFICIAL Banner & RL Slime Greeting" />
 </p>
 
 <p>

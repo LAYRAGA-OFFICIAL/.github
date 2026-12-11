@@ -64,6 +64,9 @@
 <img src="https://komarev.com/ghpvc/?username=LAYRAGA-OFFICIAL&label=Profile%20Views&color=00d9ff&style=for-the-badge" alt="Profile Views" />
 </p>
 
+<!-- Setelah mengupload hero-3d.svg ke folder profile/, hapus tanda komentar di bawah ini untuk menampilkan animasi 3D -->
+<!-- <p><img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/hero-3d.svg" width="100%" alt="LAYRAGA OFFICIAL 3D Showcase" /></p> -->
+
 <p>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 </p>
@@ -129,13 +132,13 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 
 <h3>🌐 Hublr</h3>
 
 <p>
 <a href="https://github.com/LAYRAGA-OFFICIAL/hublr">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=500&color=00D9FF&center=true&vCenter=true&width=300&height=40&lines=Centralized+Hub+App..." alt="Hublr" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=500&color=00D9FF&center=true&vCenter=true&width=240&height=40&lines=Open-Source+Web+Dashboard" alt="Hublr" />
 </a>
 </p>
 
@@ -146,17 +149,18 @@
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Status-Actively%20Developing-00d9ff?style=flat-square&labelColor=0d1117" alt="Hublr Status" />
+<img src="https://img.shields.io/github/stars/LAYRAGA-OFFICIAL/hublr?style=flat-square&color=00d9ff&labelColor=0d1117" alt="Hublr Stars" />
+<img src="https://img.shields.io/badge/Release-v1.0.0-10b981?style=flat-square&labelColor=0d1117" alt="Hublr Release" />
 </p>
 
 </td>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 
 <h3>🔍 Scanlr</h3>
 
 <p>
 <a href="https://github.com/LAYRAGA-OFFICIAL/scanlr">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=500&color=EC4899&center=true&vCenter=true&width=300&height=40&lines=Smart+Scanning+Tool..." alt="Scanlr" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=500&color=EC4899&center=true&vCenter=true&width=240&height=40&lines=AI+Web+Security+Scanner" alt="Scanlr" />
 </a>
 </p>
 
@@ -167,7 +171,29 @@
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Status-Actively%20Developing-ec4899?style=flat-square&labelColor=0d1117" alt="Scanlr Status" />
+<img src="https://img.shields.io/github/stars/LAYRAGA-OFFICIAL/scanlr?style=flat-square&color=ec4899&labelColor=0d1117" alt="Scanlr Stars" />
+<img src="https://img.shields.io/badge/Release-v1.0.0-10b981?style=flat-square&labelColor=0d1117" alt="Scanlr Release" />
+</p>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<h3>🕵️ SQLLR</h3>
+
+<p>
+<a href="https://github.com/LAYRAGA-OFFICIAL">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=500&color=8B5CF6&center=true&vCenter=true&width=240&height=40&lines=2D+Pixel+SQL+Detective" alt="Sqllr" />
+</a>
+</p>
+
+<p>
+<a href="https://github.com/LAYRAGA-OFFICIAL">
+<img src="https://img.shields.io/badge/Project-SQLLR-8b5cf6?style=for-the-badge&logo=github&labelColor=0d1117" alt="Sqllr Project" />
+</a>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Status-In%20Development-8b5cf6?style=flat-square&labelColor=0d1117" alt="Sqllr Status" />
 </p>
 
 </td>
@@ -307,70 +333,25 @@
 <div align="center">
 <h2><img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35" alt="Tech Stack" /> Tech Stack</h2>
 
-<h3>🎨 Frontend</h3>
+<h3>🎨 Frontend &amp; Mobile</h3>
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,vite&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,flutter,dart,react,nextjs&theme=dark" alt="Frontend" />
 </p>
 
-<h3>⚙️ Backend</h3>
+<h3>⚙️ Backend &amp; API</h3>
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,go,rust,graphql&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,php,nodejs,express&theme=dark" alt="Backend" />
 </p>
 
 <h3>🗄️ Database &amp; Cloud</h3>
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase,supabase,aws,docker,vercel&theme=dark" alt="Database and Cloud" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase,supabase,docker,vercel&theme=dark" alt="Database and Cloud" />
 </p>
 
 <h3>🛠️ Tools</h3>
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,bash&theme=dark" alt="Tools" />
 </p>
-</div>
-
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      GITHUB REPOSITORIES                        -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-<h2><img src="https://media.giphy.com/media/W5YVAfSttCqreIBM3D/giphy.gif" width="35" alt="Repositories" /> GitHub Repositories</h2>
-
-<table align="center" width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-<h3>🌐 HUBLR</h3>
-<p>
-<a href="https://github.com/LAYRAGA-OFFICIAL/hublr">
-<img src="https://img.shields.io/github/stars/LAYRAGA-OFFICIAL/hublr?style=for-the-badge&color=00d9ff&labelColor=0d1117" alt="Hublr Stars" />
-</a>
-<a href="https://github.com/LAYRAGA-OFFICIAL/hublr/blob/main/LICENSE">
-<img src="https://img.shields.io/github/license/LAYRAGA-OFFICIAL/hublr?style=for-the-badge&color=10b981&labelColor=0d1117" alt="Hublr License" />
-</a>
-</p>
-<p>
-<img src="https://img.shields.io/github/last-commit/LAYRAGA-OFFICIAL/hublr?style=flat-square&color=00d9ff&labelColor=0d1117" alt="Hublr Last Commit" />
-</p>
-</td>
-<td width="50%" align="center" valign="top">
-<h3>🔍 SCANLR</h3>
-<p>
-<a href="https://github.com/LAYRAGA-OFFICIAL/scanlr">
-<img src="https://img.shields.io/github/stars/LAYRAGA-OFFICIAL/scanlr?style=for-the-badge&color=ec4899&labelColor=0d1117" alt="Scanlr Stars" />
-</a>
-<a href="https://github.com/LAYRAGA-OFFICIAL/scanlr/blob/main/LICENSE">
-<img src="https://img.shields.io/github/license/LAYRAGA-OFFICIAL/scanlr?style=for-the-badge&color=10b981&labelColor=0d1117" alt="Scanlr License" />
-</a>
-</p>
-<p>
-<img src="https://img.shields.io/github/last-commit/LAYRAGA-OFFICIAL/scanlr?style=flat-square&color=ec4899&labelColor=0d1117" alt="Scanlr Last Commit" />
-</p>
-</td>
-</tr>
-</table>
 </div>
 
 <div align="center">
@@ -398,26 +379,32 @@
 <td width="25%" valign="top">
 <p><img src="https://img.shields.io/badge/Q2%202026-Launch-ec4899?style=for-the-badge&labelColor=0d1117" alt="Q2 2026" /></p>
 <ul>
-<li>Hublr &amp; Scanlr Public Release</li>
-<li>Open Source Documentation</li>
-<li>Community Outreach</li>
+<li>Hublr v1.0.0 Release</li>
+<li>Scanlr v1.0.0 Release</li>
+<li>Open Source Docs</li>
 </ul>
 </td>
 <td width="25%" valign="top">
 <p><img src="https://img.shields.io/badge/Q3%202026-Growth-8b5cf6?style=for-the-badge&labelColor=0d1117" alt="Q3 2026" /></p>
 <ul>
-<li>Feature Enhancements</li>
-<li>Contributor Program</li>
-<li>v2.0 Releases</li>
+<li>Scanlr v1.1 Beta</li>
+<li>SQLLR Development</li>
+<li>Tech &amp; AI Reel Series</li>
 </ul>
 </td>
 <td width="25%" valign="top">
 <p><img src="https://img.shields.io/badge/Q4%202026-Scale-10b981?style=for-the-badge&labelColor=0d1117" alt="Q4 2026" /></p>
 <ul>
-<li>Platform Integration</li>
-<li>Global Community Expansion</li>
+<li>SQLLR Public Release</li>
+<li>Community &amp; Collabs</li>
 <li>Annual Review</li>
 </ul>
 </td>
 </tr>
 </table>
+
+<div align="center">
+<p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer" />
+</p>
+</div>

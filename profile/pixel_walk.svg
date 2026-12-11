@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 170" width="100%" height="170" shape-rendering="crispEdges" role="img" aria-label="LAYRAGA OFFICIAL Pixel Detective Activity">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="70%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b2e"/>
+    </linearGradient>
+    <linearGradient id="neonRoad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d9ff"/>
+      <stop offset="50%" stop-color="#ff2e4c"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Night Sky Background -->
+  <rect width="960" height="170" rx="12" fill="url(#skyGrad)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Twinkling Pixel Stars -->
+  <g fill="#e2e8f0">
+    <rect x="65" y="20" width="3" height="3" opacity="0.8">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="210" y="16" width="2" height="2" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="380" y="24" width="3" height="3" fill="#00d9ff" opacity="0.7">
+      <animate attributeName="opacity" values="0.8;0.1;0.8" dur="1.9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="720" y="22" width="3" height="3" fill="#ec4899" opacity="0.8">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="880" y="15" width="2" height="2" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Pixel City Skyline Silhouette -->
+  <g fill="#111827">
+    <rect x="20" y="68" width="48" height="70"/>
+    <rect x="74" y="52" width="56" height="86"/>
+    <rect x="138" y="76" width="42" height="62"/>
+    <rect x="240" y="58" width="64" height="80"/>
+    <rect x="312" y="72" width="46" height="66"/>
+    <rect x="430" y="48" width="68" height="90"/>
+    <rect x="506" y="68" width="52" height="70"/>
+    <rect x="640" y="54" width="60" height="84"/>
+    <rect x="708" y="74" width="48" height="64"/>
+    <rect x="820" y="52" width="64" height="86"/>
+    <rect x="892" y="70" width="48" height="68"/>
+  </g>
+
+  <!-- Neon Rooftop Billboards -->
+  <g>
+    <rect x="172" y="52" width="60" height="18" rx="3" fill="#0d1117" stroke="#00d9ff" stroke-width="1.2"/>
+    <text x="202" y="64" text-anchor="middle" fill="#00d9ff" font-family="Fira Code, monospace" font-size="9" font-weight="700">HUBLR</text>
+
+    <rect x="556" y="48" width="68" height="18" rx="3" fill="#0d1117" stroke="#ff2e4c" stroke-width="1.2"/>
+    <text x="590" y="60" text-anchor="middle" fill="#ff2e4c" font-family="Fira Code, monospace" font-size="9" font-weight="700">SCANLR</text>
+
+    <rect x="752" y="52" width="62" height="18" rx="3" fill="#0d1117" stroke="#a855f7" stroke-width="1.2"/>
+    <text x="783" y="64" text-anchor="middle" fill="#a855f7" font-family="Fira Code, monospace" font-size="9" font-weight="700">SQLLR</text>
+  </g>
+
+  <!-- Interactive Pixel Coding Desk at Center (x=455) -->
+  <g transform="translate(455, 96)">
+    <!-- Desk -->
+    <rect x="0" y="24" width="52" height="4" fill="#475569"/>
+    <rect x="4" y="28" width="4" height="14" fill="#334155"/>
+    <rect x="44" y="28" width="4" height="14" fill="#334155"/>
+    <!-- Glowing Monitor -->
+    <rect x="12" y="4" width="28" height="18" fill="#0f172a" stroke="#00d9ff" stroke-width="1.5"/>
+    <rect x="23" y="22" width="6" height="2" fill="#64748b"/>
+    <!-- Animated Code Lines on Screen -->
+    <rect x="16" y="8" width="14" height="2" fill="#00d9ff">
+      <animate attributeName="width" values="6;18;10;18" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="13" width="18" height="2" fill="#ff2e4c">
+      <animate attributeName="width" values="18;8;16;8" dur="1.7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="17" width="10" height="2" fill="#10b981"/>
+  </g>
+
+  <!-- Neon Sidewalk & Ground -->
+  <rect x="0" y="138" width="960" height="32" fill="#0a0f1c"/>
+  <rect x="0" y="138" width="960" height="2" fill="url(#neonRoad)"/>
+  <g fill="#334155">
+    <rect x="30" y="152" width="36" height="3" rx="1"/>
+    <rect x="150" y="152" width="36" height="3" rx="1"/>
+    <rect x="270" y="152" width="36" height="3" rx="1"/>
+    <rect x="390" y="152" width="36" height="3" rx="1"/>
+    <rect x="510" y="152" width="36" height="3" rx="1"/>
+    <rect x="630" y="152" width="36" height="3" rx="1"/>
+    <rect x="750" y="152" width="36" height="3" rx="1"/>
+    <rect x="870" y="152" width="36" height="3" rx="1"/>
+  </g>
+
+  <!-- 2D Pixel Detective: Walks in -> Stops at Coding Desk & Waves Greeting -> Walks out (16s loop) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      values="-60,0; 412,0; 412,0; 990,0"
+      keyTimes="0; 0.32; 0.70; 1"
+      dur="16s" repeatCount="indefinite"/>
+
+    <g transform="translate(0, 86)">
+      <!-- Ground Shadow -->
+      <rect x="8" y="52" width="22" height="4" fill="#000000" opacity="0.45"/>
+
+      <!-- Speech Bubble Greeting Visitors while at Desk -->
+      <g transform="translate(36, -34)">
+        <animate attributeName="opacity"
+          values="0; 0; 1; 1; 0; 0"
+          keyTimes="0; 0.34; 0.38; 0.66; 0.70; 1"
+          dur="16s" repeatCount="indefinite"/>
+        <rect x="0" y="0" width="190" height="34" rx="8" fill="#111827" stroke="#00d9ff" stroke-width="1.5"/>
+        <text x="12" y="14" fill="#00d9ff" font-family="Fira Code, monospace" font-size="10" font-weight="700">Hi! Welcome! 👋</text>
+        <text x="12" y="27" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="10">Check out our open-source apps</text>
+      </g>
+
+      <!-- Upper Body -->
+      <g>
+        <!-- Fedora Hat -->
+        <rect x="8" y="0" width="20" height="4" fill="#1e293b"/>
+        <rect x="4" y="4" width="28" height="3" fill="#334155"/>
+        <rect x="8" y="3" width="20" height="2" fill="#ff2e4c"/>
+        <!-- Face -->
+        <rect x="9" y="7" width="18" height="12" fill="#fbd3b6"/>
+        <!-- Neon Visor -->
+        <rect x="19" y="10" width="8" height="4" fill="#0f172a"/>
+        <rect x="21" y="11" width="5" height="2" fill="#00d9ff"/>
+        <!-- Trench Coat -->
+        <rect x="7" y="19" width="22" height="20" fill="#1e293b"/>
+        <rect x="16" y="19" width="4" height="20" fill="#0f172a"/>
+        <rect x="7" y="28" width="22" height="3" fill="#475569"/>
+
+        <!-- Arm: Coding/Waving at Desk -->
+        <g>
+          <animateTransform attributeName="transform" type="rotate"
+            values="0 27 24; 0 27 24; -35 27 24; 10 27 24; -35 27 24; 0 27 24; 0 27 24"
+            keyTimes="0; 0.34; 0.42; 0.50; 0.58; 0.68; 1"
+            dur="16s" repeatCount="indefinite"/>
+          <rect x="27" y="22" width="10" height="5" fill="#334155"/>
+          <rect x="36" y="21" width="4" height="5" fill="#fbd3b6"/>
+        </g>
+      </g>
+
+      <!-- Walking Legs Frame A (Active when moving, hidden when stopped) -->
+      <g>
+        <animate attributeName="opacity" values="1;0;1" dur="0.45s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="10" y="39" width="6" height="13" fill="#0f172a"/>
+        <rect x="20" y="39" width="6" height="11" fill="#0f172a"/>
+        <rect x="10" y="49" width="8" height="3" fill="#ff2e4c"/>
+        <rect x="20" y="48" width="8" height="3" fill="#ff2e4c"/>
+      </g>
+
+      <!-- Walking Legs Frame B -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;0" dur="0.45s" calcMode="discrete" repeatCount="indefinite"/>
+        <rect x="8" y="39" width="6" height="11" fill="#0f172a"/>
+        <rect x="22" y="39" width="6" height="13" fill="#0f172a"/>
+        <rect x="8" y="48" width="8" height="3" fill="#ff2e4c"/>
+        <rect x="22" y="49" width="8" height="3" fill="#ff2e4c"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -4,8 +4,9 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 
-<!-- Upload slime-peek.svg ke folder profile/ lalu hapus tanda komentar di bawah ini agar slime bergelantungan di paling atas profil -->
-<!-- <p><img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/slime-peek.svg" width="100%" alt="RL Slime Greeting" /></p> -->
+<p>
+<img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/slime_peek.svg" width="100%" alt="RL Slime Greeting" />
+</p>
 
 <p>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=LAYRAGA%20OFFICIAL&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Building%20apps%20that%20matter.&descAlignY=55&descSize=20&descAlign=50" alt="LAYRAGA OFFICIAL Banner" />
@@ -67,9 +68,13 @@
 <img src="https://komarev.com/ghpvc/?username=LAYRAGA-OFFICIAL&label=Profile%20Views&color=00d9ff&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<!-- Upload hero-3d.svg dan pixel-walk.svg ke folder profile/ lalu hapus tanda komentar di bawah ini -->
-<!-- <p><img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/hero-3d.svg" width="100%" alt="LAYRAGA OFFICIAL 3D Showcase" /></p> -->
-<!-- <p><img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/pixel-walk.svg" width="100%" alt="LAYRAGA OFFICIAL Pixel Detective Activity" /></p> -->
+<p>
+<img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/hero-3d.svg" width="100%" alt="LAYRAGA OFFICIAL 3D Showcase" />
+</p>
+
+<p>
+<img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/pixel_walk.svg" width="100%" alt="LAYRAGA OFFICIAL Pixel Detective Activity" />
+</p>
 
 <p>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />

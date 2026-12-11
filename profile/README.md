@@ -64,8 +64,9 @@
 <img src="https://komarev.com/ghpvc/?username=LAYRAGA-OFFICIAL&label=Profile%20Views&color=00d9ff&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<!-- Setelah mengupload hero-3d.svg ke folder profile/, hapus tanda komentar di bawah ini untuk menampilkan animasi 3D -->
+<!-- Upload hero-3d.svg dan pixel-walk.svg ke folder profile/ lalu hapus tanda komentar di bawah ini -->
 <!-- <p><img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/hero-3d.svg" width="100%" alt="LAYRAGA OFFICIAL 3D Showcase" /></p> -->
+<!-- <p><img src="https://raw.githubusercontent.com/LAYRAGA-OFFICIAL/.github/main/profile/pixel-walk.svg" width="100%" alt="LAYRAGA OFFICIAL Pixel Detective & RL Mascot" /></p> -->
 
 <p>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
